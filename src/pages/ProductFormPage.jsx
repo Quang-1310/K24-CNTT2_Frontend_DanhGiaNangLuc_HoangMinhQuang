@@ -86,7 +86,7 @@ export default function ProductFormPage() {
     if (!trimmedSku) {
       newErrors.sku = 'Vui lòng nhập mã SKU';
     } else if (!SKU_REGEX.test(trimmedSku)) {
-      newErrors.sku = 'SKU phải đúng dạng ABC-1234 (3 chữ in hoa, dấu gạch ngang, 4 chữ số)';
+      newErrors.sku = 'SKU phải đúng dạng AB-12345 (2 chữ in hoa, dấu gạch ngang, 5 chữ số)';
     }
 
     if (!form.category) {
