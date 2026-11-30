@@ -53,6 +53,53 @@ a {
   color: #111827;
 }
 
+/* Filter Bar */
+.filter-bar {
+  display: grid;
+  grid-template-columns: 1fr 200px 200px;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.search-input,
+.filter-select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+.search-input:focus,
+.filter-select:focus {
+  outline: none;
+  border-color: #b91c1c;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.page-current {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  min-width: 64px;
+  text-align: center;
+}
+
+.btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 /* Buttons */
 .btn-primary {
   display: inline-block;
@@ -359,6 +406,10 @@ a {
 
   .page-header h1 {
     font-size: 22px;
+  }
+
+  .filter-bar {
+    grid-template-columns: 1fr;
   }
 
   .table-wrapper {
